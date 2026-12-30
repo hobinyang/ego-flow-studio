@@ -1,0 +1,28 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "ego-flow-studio",
+  "displayName": "Ego Flow Studio",
+  "version": "1.0.0",
+  "description": "Orchestrate Nano Banana 3 prompt design and 2-4 parallel EgoLite browser workers on Google Flow.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Verify EgoLite and Google Flow sign-in on this Mac",
+    "Brainstorm prompts and generate 4 parallel 1K images in Google Flow",
+    "Run a 4-shot consistent character sheet at native 2K in Google Flow"
+  ],
+  "author": {
+    "name": "hobinyang",
+    "url": "https://github.com/hobinyang"
+  },
+  "homepage": "https://github.com/hobinyang/ego-flow-studio#readme",
+  "repository": "https://github.com/hobinyang/ego-flow-studio",
+  "license": "MIT",
+  "keywords": [
+    "google-flow",
+    "nano-banana-3",
+    "egolite",
+    "ego-browser",
+    "image-generation",
+    "subagents"
+  ]
+}
